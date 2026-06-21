@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "duplicatemanager"
+version = "0.1.0"
+description = "Cross-platform duplicate photo and video cleanup application."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "DuplicateManager Contributors" }
+]
+dependencies = [
+  "PySide6>=6.7",
+  "send2trash>=1.8",
+  "Pillow>=10.0",
+  "ImageHash>=4.3",
+  "opencv-python>=4.9",
+  "numpy>=1.26",
+  "platformdirs>=4.2",
+  "rich>=13.7",
+  "pillow-heif>=0.15",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+duplicatemanager = "duplicatemanager.app:main"
+
+[tool.setuptools.packages.find]
+include = ["duplicatemanager*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
