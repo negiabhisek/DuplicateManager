@@ -32,8 +32,10 @@ dev = [
 duplicatemanager = "duplicatemanager.app:main"
 
 [tool.setuptools.packages.find]
+where = ["src"]
 include = ["duplicatemanager*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["src"]
 addopts = "-q"

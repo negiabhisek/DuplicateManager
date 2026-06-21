@@ -57,7 +57,7 @@ To package DuplicateManager into a standalone executable using **PyInstaller**:
    ```
 2. Build the executable:
    ```powershell
-   pyinstaller --noconsole --name "DuplicateManager" duplicatemanager/app.py
+   pyinstaller --noconsole --name "DuplicateManager" src/duplicatemanager/app.py
    ```
 3. The generated executable will be placed in the `dist/` directory.
 
